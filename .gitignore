@@ -1,0 +1,7 @@
+lab5_env/
+
+*.bin
+*.bin.gz
+
+.ipynb_checkpoints/
+__pycache__/
